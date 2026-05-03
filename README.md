@@ -23,7 +23,7 @@ CS Engineer passionate about building intelligent backend systems and ML-powered
 
 ## Experience
 
-**Affinsys AI** — SDE Intern · *March 2025 – Present*
+**Affinsys AI** — SDE Intern · *March 2026 – Present*
 - Building AI-driven backend systems and intelligent automation workflows
 - Developing scalable APIs and async task processing with Celery + Redis
 - `Python` `Django` `FastAPI` `Celery` `Redis` `REST APIs` `Git`
